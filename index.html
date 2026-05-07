@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árnyak között</title>
+    <link rel="stylesheet" href="style.css">
+	<div class="candle">
+    <div class="flame"></div>
+    <div class="wick"></div>
+</div>
+
+    <!-- Gótikus betűtípus -->
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card">
+        <h1>✦ Árnyak között ✦</h1>
+
+        <p class="intro">
+            Ez nem egy önéletrajz.<br>
+            Inkább egy nyom a falon, amit valaki ott hagyott.
+        </p>
+
+        <div class="box">
+            <h2>✧ Gondolatok</h2>
+            <p>
+                Ez az oldal egy kis világ. Sötét, csendes, de nem üres.
+                Inkább érzésekből áll, mint adatokból.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>✧ Jelenlét</h2>
+            <p>
+                Nem minden történetnek kell név, cím vagy magyarázat.
+                Néha elég, hogy létezik.
+            </p>
+        </div>
+
+        <a href="belso.html" class="gomb" onclick="fadeOut(event)">Belépés mélyebbre</a>
+    </div>
+	<script>
+function fadeOut(event) {
+    event.preventDefault();
+
+    document.body.style.opacity = "0";
+
+    setTimeout(() => {
+        window.location.href = "belso.html";
+    }, 600);
+}
+</script>
+
+</body>
+</html>

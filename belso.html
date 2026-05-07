@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belső tér</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="inner">
+
+        <h1>✦ Belső tér ✦</h1>
+
+        <p class="subtitle">
+            Egy hely, ahol a gondolatok lassabban mozognak.
+        </p>
+
+        <div class="section">
+            <h2>📜 Jegyzetek</h2>
+            <p>
+                Nem minden gondolat akar hangos lenni. Van, amelyik csak
+                csendben marad, amíg meg nem értik.
+            </p>
+        </div>
+		<div class="section">
+    <h2>🌙 Napi gondolat</h2>
+    <p id="dailyText">
+        ...
+    </p>
+</div>
+
+        <div class="section">
+            <h2>🗝️ Kapuk</h2>
+            <p>
+                Minden oldal csak egy része a térnek.
+                Van, ami még zárva marad.
+            </p>
+
+            <a href="index.html" class="gomb">Vissza a kezdethez</a>
+        </div>
+
+    </div>
+	<div class="section">
+    <h2>🕰 Látogatások</h2>
+    <p>Megnyitások száma: <span id="counter">0</span></p>
+	<div class="section">
+    <h2>🎵 Zene</h2>
+
+    <audio controls>
+        <source src="zene.mp3" type="audio/mpeg">
+    </audio>
+</div>
+</div>
+<div class="section">
+    <h2>🖼 Galéria</h2>
+    <p>
+        Rajzok, festmények és megőrzött pillanatok.
+    </p>
+
+    <a href="galeria.html" class="gomb">Megnyitás</a>
+</div>
+	<script>
+const idezetek = [
+    "Könnyen elfeledkezhetünk róla, hogy a történelem jelenleg is zajlik. - Bill Gates",
+    "Virágók közt feküdni lenn a földön /S akarsz, akarsz-e játszani halált - Kosztolányi Dezső",
+    "A sötétségben is lehet irányt találni.",
+    "Ami lassan épül, tovább marad.",
+    "Nem kell mindent megérteni, elég érezni.",
+    "A gondolatok néha csak vendégek."
+];
+
+const index = Math.floor(Math.random() * idezetek.length);
+document.getElementById("dailyText").textContent = idezetek[index];
+
+let count = localStorage.getItem("visitCount");
+
+if (!count) {
+    count = 0;
+}
+
+count++;
+localStorage.setItem("visitCount", count);
+
+document.getElementById("counter").textContent = count;
+</script>
+
+</body>
+</html>
